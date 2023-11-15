@@ -10,6 +10,7 @@ Database queries, such as ones described by DML(Data Manipulation Languages) suc
 
 In simple terms, an aggregation performs the following:
 Aggregate(Input table) => Result Table
+
 ![image](https://github.com/XD-inTheShell/parallelAggregationPrimitive/assets/66044263/c02602b3-012f-4941-8ef0-2b2de82e3161)
 
 Where a summation of values is performed on each key. In a database setting, these tables can have millions of rows, therefore there is a chance to parallelize this operation to vastly improve the performance. 
