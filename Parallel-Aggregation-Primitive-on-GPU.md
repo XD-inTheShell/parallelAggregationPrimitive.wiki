@@ -60,8 +60,11 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 **WEEK 2** Nov 20 - Nov 26: Finish implementation and start adding performance collection 
 
 **WEEK 3** Nov 27 - Dec 03: Start hashtable optimizations, start performance analysis
+-------------------------------------------------------------------------------------
+**WEEK 4** Dec 04 - Dec 10: Optimization
 
-**WEEK 4** Dec 04 - Dec 10: Further Optimization, stats collection
+&emsp; Xiying: (cucoImplementation|SimpleHash Optimization)
+&emsp; Simon: 
 
-**WEEK 5** Dec 11 - Dec 14: Overflow
+**WEEK 5** Dec 11 - Dec 14: Stats collection, report and poster.
 
