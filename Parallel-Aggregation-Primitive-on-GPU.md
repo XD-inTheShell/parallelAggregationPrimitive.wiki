@@ -77,9 +77,9 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 
 **WEEK 5** Dec 11 - Dec 14: 
 
-%emsp; First half: More comprehensive benchmarking with more fine-grained parameter sweeping (All)
-%emsp; First half: Handle overflowed tasks (All)
-%emsp; Second half: Making final report/poster (All)
+&emsp; First half: More comprehensive benchmarking with more fine-grained parameter sweeping (All)
+&emsp; First half: Handle overflowed tasks (All)
+&emsp; Second half: Making final report/poster (All)
 
 ## PROGRESS
 ### SYCL
