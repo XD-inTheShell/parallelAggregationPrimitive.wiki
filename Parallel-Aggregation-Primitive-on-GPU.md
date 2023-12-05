@@ -38,7 +38,7 @@ Because of the nature of the GPU being a throughput machine and its memory hiera
 ## GOALS AND DELIVERABLES
 * Deliverables: Two versions of our implementation one in SYCL one in CUDA
 * Poster Session Deliverables: Plots for performance analysis across tunable parameters.
-* Goals:
+* Goals(at proposal time):
   - (Plan) Implement naive parallel aggregation in both languages, with no optimization of local “scratchpad” in each partition
   - (Plan) Implement hash table implementation described in [3][4].
   - (Plan) Performance comparison between:
@@ -47,6 +47,12 @@ Because of the nature of the GPU being a throughput machine and its memory hiera
      - CUDA naive vs CUDA hashtable (Can CUDA achieve better performance through development? Is the improvement bigger in CUDA or SYCL)
      - Sycl hashtable vs CUDA hashtable (How do SYCL and CUDA limit the ceiling optimization?)
   - (Reach) Implement scratchpad optimizations from our own ideas and analyze their performance
+Goals (revised at milestone):
+We will produce an optimization study in both programming languages, documenting how each step of optimization influences the performance crossed with the two languages. This way, we gain insight into how each optimization improves performance within a language, and evaluate the ease of implementing optimizations in each language.
+Some planned optimization strategies:
+  -From array-based scratchpad to hashtable-based
+  -Placing the hashtables into GPU's shared memory
+  -Reordering of inputs to minimize memory contention
 
 ## PLATFORM CHOICE
 Our current plan is to run on GHC’s machine which uses NVIDIA 2080 GPU since its available to us. 
@@ -65,15 +71,20 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 
 **WEEK 4** Dec 04 - Dec 10: Optimization
 
-&emsp; Xiying: ( cucoImplementation | SimpleHash Optimization )
+&emsp; Xiying: ( cuco Implementation | SimpleHash Optimization )
 
-&emsp; Simon: 
+&emsp; Simon: Experiment with introducing partial hashtable in GPU shared memory to improve memory limitation
 
-**WEEK 5** Dec 11 - Dec 14: Stats collection, report and poster.
+**WEEK 5** Dec 11 - Dec 14: 
+
+%emsp; First half: More comprehensive benchmarking with more fine-grained parameter sweeping (All)
+%emsp; First half: Handle overflowed tasks (All)
+%emsp; Second half: Making final report/poster (All)
 
 ## PROGRESS
 ### SYCL
 - Set up environment.
+- Finished Naive and global memory hashtable implementation
 ### CUDA
 - Familiarized with the cuCollection static hashmap library.
 - Implemented a murmur3 simple hashmap on global memory.
