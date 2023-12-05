@@ -47,7 +47,7 @@ Because of the nature of the GPU being a throughput machine and its memory hiera
      - CUDA naive vs CUDA hashtable (Can CUDA achieve better performance through development? Is the improvement bigger in CUDA or SYCL)
      - Sycl hashtable vs CUDA hashtable (How do SYCL and CUDA limit the ceiling optimization?)
   - (Reach) Implement scratchpad optimizations from our own ideas and analyze their performance
-Goals (revised at milestone):
+* Goals (revised at milestone):
 We will produce an optimization study in both programming languages, documenting how each step of optimization influences the performance crossed with the two languages. This way, we gain insight into how each optimization improves performance within a language, and evaluate the ease of implementing optimizations in each language.
 Some planned optimization strategies:
   -From array-based scratchpad to hashtable-based
