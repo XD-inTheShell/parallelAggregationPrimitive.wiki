@@ -71,3 +71,10 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 
 **WEEK 5** Dec 11 - Dec 14: Stats collection, report and poster.
 
+## PROGRESS
+### SYCL
+- Set up environment.
+### CUDA
+- Familiarized with the cuCollection static hashmap library.
+- Implemented a murmur3 simple hashmap on global memory.
+
