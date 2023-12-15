@@ -82,5 +82,6 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 ## PROGRESS
 **DONE, goal achieved.**
 
+## RESULTS
 [---* Link to the Report *---](https://docs.google.com/document/d/1TogtlM1oQXwqCamUKr9EyIlJmcu6gmJwX9WrhG2ofWc/edit?usp=sharing)
 
