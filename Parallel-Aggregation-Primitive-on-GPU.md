@@ -82,6 +82,9 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 ## PROGRESS
 **DONE, goal achieved.**
 
+##Work Split
+50/50 work split with one person on SYCL another on CUDA. Carried out analysis together
+
 ## RESULTS
 [---* Link to the Report *---](https://docs.google.com/document/d/1TogtlM1oQXwqCamUKr9EyIlJmcu6gmJwX9WrhG2ofWc/edit?usp=sharing)
 
