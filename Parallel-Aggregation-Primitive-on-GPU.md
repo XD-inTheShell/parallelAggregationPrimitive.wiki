@@ -67,8 +67,6 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 
 **WEEK 3** Nov 27 - Dec 03: Start hashtable optimizations, start performance analysis
 
-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-
-
 **WEEK 4** Dec 04 - Dec 10: Optimization
 
 &emsp; Xiying: ( cuco Implementation | SimpleHash Optimization )
@@ -82,10 +80,7 @@ We chose CUDA as the other programming language because it is designed by NVIDIA
 &emsp; Second half: Making final report/poster (All)
 
 ## PROGRESS
-### SYCL
-- Set up environment.
-- Finished Naive and global memory hashtable implementation
-### CUDA
-- Familiarized with the cuCollection static hashmap library.
-- Implemented a murmur3 simple hashmap on global memory.
+**DONE, goal achieved.**
+
+[---* Link to the Report *---](https://docs.google.com/document/d/1TogtlM1oQXwqCamUKr9EyIlJmcu6gmJwX9WrhG2ofWc/edit?usp=sharing)
 
